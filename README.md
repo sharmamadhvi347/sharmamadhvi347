@@ -1,5 +1,5 @@
 # 💫 About Me:
-B.Tech in Computer Science & Engineering (SRM Institute of Science and Technology, 2024-2028) – CGPA: 9.87/10. Learning: FullStack Development
+B.Tech in Computer Science & Engineering (SRM Institute of Science and Technology, 2024-2028) – CGPA: 9.71/10. Learning: FullStack Development
 
 
 ## 🌐 Socials:
