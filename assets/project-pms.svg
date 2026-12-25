@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-labelledby="pms-title pms-desc">
+  <title id="pms-title">Project Management System (PMS)</title>
+  <desc id="pms-desc">Animated dark-neon architecture diagram showing live data packets syncing between Web, NestJS API, PostgreSQL, and Android with token encryption.</desc>
+
+  <defs>
+    <linearGradient id="pmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0916"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#091522"/>
+    </linearGradient>
+
+    <linearGradient id="pmBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="52%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+
+    <linearGradient id="pmTitleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f5d0fe"/>
+      <stop offset="48%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+
+    <radialGradient id="pmGlow" cx="50%" cy="56%" r="48%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="pmSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="pmGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#a855f7" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="pmClip">
+      <rect x="1.5" y="1.5" width="437" height="217" rx="13"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+    }
+    .sans {
+      font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    }
+    .pulse-dash {
+      stroke-dasharray: 7 11;
+      animation: flowRight 1.4s linear infinite;
+    }
+    .pulse-dash-rev {
+      stroke-dasharray: 7 11;
+      animation: flowLeft 1.4s linear infinite;
+    }
+    .pulse-dash-down {
+      stroke-dasharray: 6 9;
+      animation: flowDown 1.2s linear infinite;
+    }
+    @keyframes flowRight {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes flowLeft {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 36; }
+    }
+    @keyframes flowDown {
+      from { stroke-dashoffset: 30; }
+      to { stroke-dashoffset: 0; }
+    }
+    .pkt-web {
+      animation: moveWeb 2.2s ease-in-out infinite;
+    }
+    @keyframes moveWeb {
+      0%, 100% { transform: translateX(0px); opacity: 0.9; }
+      50% { transform: translateX(48px); opacity: 1; }
+    }
+    .pkt-and {
+      animation: moveAnd 2.2s ease-in-out infinite 0.5s;
+    }
+    @keyframes moveAnd {
+      0%, 100% { transform: translateX(0px); opacity: 0.9; }
+      50% { transform: translateX(-48px); opacity: 1; }
+    }
+    .pkt-db {
+      animation: moveDb 1.8s ease-in-out infinite 0.25s;
+    }
+    @keyframes moveDb {
+      0%, 100% { transform: translateY(0px); opacity: 0.85; }
+      50% { transform: translateY(24px); opacity: 1; }
+    }
+    .lock-glow {
+      animation: lockPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes lockPulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    .sync-dot {
+      animation: syncBlink 1.6s ease-in-out infinite;
+    }
+    @keyframes syncBlink {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+  ]]></style>
+
+  <rect x="1.5" y="1.5" width="437" height="217" rx="13" fill="url(#pmBg)"/>
+
+  <g clip-path="url(#pmClip)">
+    <rect x="0" y="0" width="440" height="220" fill="url(#pmGlow)"/>
+    <rect x="0" y="34" width="440" height="186" fill="url(#pmGrid)"/>
+
+    <!-- Top HUD bar -->
+    <rect x="0" y="0" width="440" height="34" fill="#0f172a" fill-opacity="0.88"/>
+    <line x1="0" y1="34" x2="440" y2="34" stroke="#334155" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="16" y="21" class="mono" font-size="10.2" fill="#94a3b8" letter-spacing="0.8">02 // CROSS-PLATFORM</text>
+    <circle class="sync-dot" cx="362" cy="17.5" r="3.4" fill="#a855f7" filter="url(#pmSoft)"/>
+    <text x="372" y="21" class="mono" font-size="9.5" font-weight="600" fill="#d8b4fe" letter-spacing="0.6">SYNCED</text>
+
+    <!-- Title -->
+    <text x="18" y="61" class="sans" font-size="22" font-weight="900" letter-spacing="1.8" fill="url(#pmTitleGrad)" filter="url(#pmSoft)">PMS</text>
+    <text x="77" y="59" class="sans" font-size="11.5" font-weight="600" fill="#cbd5e1">Project Management System</text>
+
+    <!-- Architecture Canvas Box -->
+    <rect x="16" y="70" width="408" height="104" rx="10" fill="#090d16" fill-opacity="0.85" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
+
+    <!-- Encrypted Lock Badge (floating above API) -->
+    <g class="lock-glow" transform="translate(181, 75)" filter="url(#pmSoft)">
+      <rect x="0" y="0" width="78" height="16" rx="8" fill="#1e1b4b" stroke="#34d399" stroke-opacity="0.7" stroke-width="0.9"/>
+      <g transform="translate(9, 3)" fill="none" stroke="#34d399" stroke-width="1.2">
+        <path d="M 2 4.5 V 3 a 2 2 0 0 1 4 0 v 1.5"/>
+        <rect x="0.8" y="4.5" width="6.4" height="4.8" rx="1" fill="#34d399" fill-opacity="0.25"/>
+      </g>
+      <text x="21" y="11" class="mono" font-size="7.2" font-weight="700" fill="#6ee7b7" letter-spacing="0.4">TOKEN ENC</text>
+    </g>
+
+    <!-- Connection Tracks -->
+    <g fill="none" stroke-linecap="round">
+      <!-- WEB <-> API -->
+      <line x1="112" y1="113" x2="164" y2="113" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="2"/>
+      <line class="pulse-dash" x1="112" y1="113" x2="164" y2="113" stroke="#22d3ee" stroke-width="1.8"/>
+      <!-- API <-> ANDROID -->
+      <line x1="276" y1="113" x2="328" y2="113" stroke="#f43f5e" stroke-opacity="0.25" stroke-width="2"/>
+      <line class="pulse-dash-rev" x1="276" y1="113" x2="328" y2="113" stroke="#fb7185" stroke-width="1.8"/>
+      <!-- API <-> POSTGRES -->
+      <line x1="220" y1="130" x2="220" y2="144" stroke="#a855f7" stroke-opacity="0.3" stroke-width="2"/>
+      <line class="pulse-dash-down" x1="220" y1="130" x2="220" y2="144" stroke="#c084fc" stroke-width="1.8"/>
+    </g>
+
+    <!-- Traveling Glowing Packets -->
+    <g filter="url(#pmSoft)">
+      <circle class="pkt-web" cx="114" cy="113" r="3" fill="#67e8f9"/>
+      <circle class="pkt-and" cx="326" cy="113" r="3" fill="#fb7185"/>
+      <circle class="pkt-db" cx="220" cy="126" r="2.6" fill="#d8b4fe"/>
+    </g>
+
+    <!-- Node 1: WEB -->
+    <g transform="translate(30, 95)">
+      <rect x="0" y="0" width="82" height="36" rx="7" fill="#082f49" stroke="#22d3ee" stroke-opacity="0.8" stroke-width="1.2"/>
+      <rect x="9" y="10" width="16" height="12" rx="2" fill="none" stroke="#67e8f9" stroke-width="1.2"/>
+      <line x1="9" y1="14" x2="25" y2="14" stroke="#67e8f9" stroke-width="1"/>
+      <text x="33" y="19.5" class="mono" font-size="10.5" font-weight="700" fill="#e0f2fe">WEB</text>
+      <text x="41" y="30" text-anchor="middle" class="mono" font-size="7" fill="#67e8f9">CLIENT</text>
+    </g>
+
+    <!-- Node 2: NestJS API -->
+    <g transform="translate(164, 95)">
+      <rect x="0" y="0" width="112" height="36" rx="7" fill="#1e1b4b" stroke="#a855f7" stroke-opacity="0.95" stroke-width="1.4" filter="url(#pmSoft)"/>
+      <text x="56" y="16" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#f3e8ff">NestJS API</text>
+      <text x="56" y="28" text-anchor="middle" class="mono" font-size="7.2" fill="#c084fc">REST · TS CONTRACTS</text>
+    </g>
+
+    <!-- Node 3: ANDROID -->
+    <g transform="translate(328, 95)">
+      <rect x="0" y="0" width="82" height="36" rx="7" fill="#3b0724" stroke="#f43f5e" stroke-opacity="0.8" stroke-width="1.2"/>
+      <rect x="8" y="8" width="10" height="16" rx="2" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+      <circle cx="13" cy="21" r="0.9" fill="#fda4af"/>
+      <text x="24" y="19.5" class="mono" font-size="9.5" font-weight="700" fill="#ffe4e6">ANDROID</text>
+      <text x="41" y="30" text-anchor="middle" class="mono" font-size="7" fill="#fda4af">MOBILE</text>
+    </g>
+
+    <!-- Node 4: PostgreSQL -->
+    <g transform="translate(160, 143)">
+      <rect x="0" y="0" width="120" height="25" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.1"/>
+      <ellipse cx="18" cy="9" rx="6.5" ry="2.5" fill="none" stroke="#67e8f9" stroke-width="1"/>
+      <path d="M 11.5 9 v 7 c 0 1.4 2.9 2.5 6.5 2.5 s 6.5 -1.1 6.5 -2.5 v -7" fill="none" stroke="#67e8f9" stroke-width="1"/>
+      <text x="68" y="16" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#bae6fd">PostgreSQL</text>
+    </g>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(16, 184)">
+      <rect x="0" y="0" width="60" height="22" rx="11" fill="#3b0724" stroke="#f43f5e" stroke-opacity="0.65" stroke-width="0.9"/>
+      <text x="30" y="14.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#fda4af">NestJS</text>
+
+      <rect x="67" y="0" width="84" height="22" rx="11" fill="#082f49" stroke="#22d3ee" stroke-opacity="0.65" stroke-width="0.9"/>
+      <text x="109" y="14.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#67e8f9">PostgreSQL</text>
+
+      <rect x="158" y="0" width="80" height="22" rx="11" fill="#1e1b4b" stroke="#a855f7" stroke-opacity="0.65" stroke-width="0.9"/>
+      <text x="198" y="14.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#d8b4fe">TypeScript</text>
+
+      <rect x="245" y="0" width="96" height="22" rx="11" fill="#0f172a" stroke="#64748b" stroke-opacity="0.7" stroke-width="0.9"/>
+      <text x="293" y="14.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#e2e8f0">Web + Android</text>
+
+      <rect x="348" y="0" width="60" height="22" rx="11" fill="#052e2b" stroke="#34d399" stroke-opacity="0.6" stroke-width="0.9"/>
+      <text x="378" y="14.5" text-anchor="middle" class="mono" font-size="8.8" font-weight="600" fill="#6ee7b7">Auth</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="437" height="217" rx="13" fill="none" stroke="url(#pmBorder)" stroke-opacity="0.78" stroke-width="1.6"/>
+</svg>
