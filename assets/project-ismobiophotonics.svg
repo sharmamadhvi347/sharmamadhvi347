@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-labelledby="pms-title pms-desc">
-  <title id="pms-title">Ismobiophotonics — Project Management System</title>
-  <desc id="pms-desc">Animated dark-neon architecture diagram showing live data packets syncing between Web, NestJS API, PostgreSQL, and Android with token encryption.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-labelledby="ismo-title ismo-desc">
+  <title id="ismo-title">Ismobiophotonics</title>
+  <desc id="ismo-desc">Animated dark-neon architecture diagram showing live data packets syncing between Web, NestJS API, PostgreSQL, and Android with token encryption.</desc>
 
   <defs>
     <linearGradient id="pmBg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -125,8 +125,7 @@
     <text x="372" y="21" class="mono" font-size="9.5" font-weight="600" fill="#d8b4fe" letter-spacing="0.6">SYNCED</text>
 
     <!-- Title -->
-    <text x="18" y="60" class="sans" font-size="17.5" font-weight="800" letter-spacing="0.4" fill="url(#pmTitleGrad)" filter="url(#pmSoft)">Ismobiophotonics</text>
-    <text x="192" y="59" class="sans" font-size="10.2" font-weight="600" fill="#cbd5e1">· Project Management · Web &amp; Android</text>
+    <text x="18" y="60" class="sans" font-size="22" font-weight="900" letter-spacing="0.8" fill="url(#pmTitleGrad)" filter="url(#pmSoft)">Ismobiophotonics</text>
 
     <!-- Architecture Canvas Box -->
     <rect x="16" y="70" width="408" height="104" rx="10" fill="#090d16" fill-opacity="0.85" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>

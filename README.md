@@ -39,42 +39,23 @@
 
 ## About Me
 
-<table>
-  <tr>
-    <td width="56%" valign="top">
-      <ul>
-        <li><strong>Student by day:</strong> B.Tech CSE at <strong>SRM Institute of Science and Technology</strong> (2024–2028) — keeping a <strong>9.79 / 10 CGPA</strong> somehow intact.</li>
-        <li><strong>Builder by night:</strong> Moving between <strong>Full-Stack</strong>, <strong>Machine Learning</strong>, and <strong>Cybersecurity</strong>—usually shipping features while double-checking why an endpoint returned <code>403</code>.</li>
-        <li><strong>Debug style:</strong> Calmly reads stack traces for 2 minutes, then adds 14 <code>console.log()</code> statements just to be sure.</li>
-        <li><strong>Weakness:</strong> Starting a "quick weekend script" and accidentally turning it into a full NestJS + PostgreSQL platform.</li>
-      </ul>
-    </td>
-    <td width="44%" valign="middle" align="center">
-      <table>
-        <tr>
-          <th align="left">Snapshot</th>
-          <th align="left">Details</th>
-        </tr>
-        <tr>
-          <td>Degree</td>
-          <td>B.Tech CSE ('28)</td>
-        </tr>
-        <tr>
-          <td>Campus</td>
-          <td>SRMIST, India</td>
-        </tr>
-        <tr>
-          <td>CGPA</td>
-          <td><strong>9.79 / 10</strong></td>
-        </tr>
-        <tr>
-          <td>Tracks</td>
-          <td>Full-Stack · ML · CyberSec</td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+```ts
+const madhvi = {
+  degree: "B.Tech CSE @ SRMIST (2024–2028)",
+  cgpa: 9.79, // out of 10 — somehow still surviving
+  domains: ["Full-Stack", "Machine Learning", "Cybersecurity"] as const,
+
+  engineeringHabits: {
+    architecture: "single source of truth > duct-taped sync",
+    security: "validate inputs, isolate tenants, encrypt tokens by default",
+    frontend: "fast, high-contrast, zero clutter",
+    debugging: "read the stack trace calmly, then question every assumption",
+  },
+
+  currently: "building full-stack AI systems that actually ship",
+  openTo: ["Software Engineering Internships", "Ambitious Builds", "Research"],
+} as const;
+```
 
 ---
 
@@ -108,7 +89,7 @@
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/sharmamadhvi347/Ismobiophotonics">
-        <img src="assets/project-pms.svg" alt="Ismobiophotonics — Cross-Platform Project Management System" width="100%" />
+        <img src="assets/project-ismobiophotonics.svg" alt="Ismobiophotonics — Cross-Platform Project Management System" width="100%" />
       </a>
       <br />
       <p align="left">
