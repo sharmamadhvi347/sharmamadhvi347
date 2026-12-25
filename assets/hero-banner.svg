@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Madhvi Sharma — Full-Stack, ML and Cybersecurity</title>
-  <desc id="hero-desc">Cyber-Noir Neon Lab animated terminal banner for Madhvi Sharma, B.Tech CSE at SRMIST with 9.79 CGPA.</desc>
+  <desc id="hero-desc">Animated terminal banner for Madhvi Sharma, B.Tech CSE at SRMIST with 9.79 CGPA.</desc>
 
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -204,7 +204,7 @@
     <circle cx="62" cy="21" r="5.5" fill="#34d399"/>
 
     <!-- Terminal path -->
-    <text x="86" y="25" class="mono" font-size="11.5" fill="#94a3b8">madhvi@cyber-lab:~/sharmamadhvi347 — zsh</text>
+    <text x="86" y="25" class="mono" font-size="11.5" fill="#94a3b8">madhvi@dev:~/sharmamadhvi347 — zsh</text>
 
     <!-- Status pill -->
     <rect x="712" y="10" width="166" height="22" rx="11" fill="#0d1117" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/>
@@ -225,8 +225,8 @@
       <tspan fill="#a855f7" font-weight="700">$</tspan>
       <tspan fill="#94a3b8"> ./boot_profile --user </tspan>
       <tspan fill="#22d3ee">sharmamadhvi347</tspan>
-      <tspan fill="#94a3b8"> --theme </tspan>
-      <tspan fill="#fb7185">cyber-noir</tspan>
+      <tspan fill="#94a3b8"> --mode </tspan>
+      <tspan fill="#fb7185">build</tspan>
     </text>
 
     <!-- Main Hero Title -->
@@ -264,7 +264,7 @@
 
     <!-- Right-side signal telemetry visualizer -->
     <g transform="translate(0, 0)">
-      <text x="802" y="102" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#64748b">LAB SIGNAL</text>
+      <text x="802" y="102" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#64748b">LIVE SIGNAL</text>
       <rect x="748" y="112" width="108" height="58" rx="8" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
       <rect class="eq1" x="756" y="122" width="8" height="36" rx="2" fill="url(#barGrad)"/>
       <rect class="eq2" x="770" y="122" width="8" height="36" rx="2" fill="url(#barGrad)"/>

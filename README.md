@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- ======================== HERO BANNER ======================== -->
-<img src="assets/hero-banner.svg" alt="Madhvi Sharma — Cyber-Noir Neon Lab Banner" width="100%" />
+<img src="assets/hero-banner.svg" alt="Madhvi Sharma — Developer Banner" width="100%" />
 
 <br />
 
@@ -22,7 +22,7 @@
 
 <!-- Quick-Jump <kbd> Navigation Bar -->
 <p>
-  <a href="#who_am_i"><kbd>&nbsp;whoami.sh&nbsp;</kbd></a>&nbsp;
+  <a href="#about_me"><kbd>&nbsp;about&nbsp;</kbd></a>&nbsp;
   <a href="#featured_builds"><kbd>&nbsp;projects/&nbsp;</kbd></a>&nbsp;
   <a href="#contribution_snake"><kbd>&nbsp;snake.svg&nbsp;</kbd></a>&nbsp;
   <a href="#tech_loadout"><kbd>&nbsp;loadout&nbsp;</kbd></a>&nbsp;
@@ -35,34 +35,52 @@
 
 ---
 
-<a id="who_am_i"></a>
+<a id="about_me"></a>
 
-## `01 // WHO_AM_I()`
+## About Me
 
-```text
-╭──────────────────────────────────────────────────────────────────────────────────╮
-│  madhvi@cyber-lab:~$ cat whoami.sh                                               │
-├──────────────────────────────────────────────────────────────────────────────────┤
-│                                                                                  │
-│   > IDENTITY   ::  Madhvi Sharma (@sharmamadhvi347)                              │
-│   > DEGREE     ::  B.Tech in Computer Science & Engineering                      │
-│   > CAMPUS     ::  SRM Institute of Science and Technology (2024–2028)           │
-│   > CGPA       ::  9.79 / 10.0                                                   │
-│   > DOMAINS    ::  Full-Stack Development × Machine Learning × Cybersecurity     │
-│   > STATUS     ::  [● ONLINE] Building resilient apps & intelligent interfaces   │
-│                                                                                  │
-│   // PHILOSOPHY                                                                  │
-│   "Write code that scales under pressure, defend every endpoint by default,      │
-│    and pair sharp engineering with interfaces that feel alive."                  │
-│                                                                                  │
-╰──────────────────────────────────────────────────────────────────────────────────╯
-```
+<table>
+  <tr>
+    <td width="56%" valign="top">
+      <ul>
+        <li><strong>Student by day:</strong> B.Tech CSE at <strong>SRM Institute of Science and Technology</strong> (2024–2028) — keeping a <strong>9.79 / 10 CGPA</strong> somehow intact.</li>
+        <li><strong>Builder by night:</strong> Moving between <strong>Full-Stack</strong>, <strong>Machine Learning</strong>, and <strong>Cybersecurity</strong>—usually shipping features while double-checking why an endpoint returned <code>403</code>.</li>
+        <li><strong>Debug style:</strong> Calmly reads stack traces for 2 minutes, then adds 14 <code>console.log()</code> statements just to be sure.</li>
+        <li><strong>Weakness:</strong> Starting a "quick weekend script" and accidentally turning it into a full NestJS + PostgreSQL platform.</li>
+      </ul>
+    </td>
+    <td width="44%" valign="middle" align="center">
+      <table>
+        <tr>
+          <th align="left">Snapshot</th>
+          <th align="left">Details</th>
+        </tr>
+        <tr>
+          <td>Degree</td>
+          <td>B.Tech CSE ('28)</td>
+        </tr>
+        <tr>
+          <td>Campus</td>
+          <td>SRMIST, India</td>
+        </tr>
+        <tr>
+          <td>CGPA</td>
+          <td><strong>9.79 / 10</strong></td>
+        </tr>
+        <tr>
+          <td>Tracks</td>
+          <td>Full-Stack · ML · CyberSec</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
 <a id="featured_builds"></a>
 
-## `02 // FEATURED_BUILDS`
+## Featured Builds
 
 <div align="center">
 
@@ -90,12 +108,12 @@
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/sharmamadhvi347/Ismobiophotonics">
-        <img src="assets/project-pms.svg" alt="Project Management System (PMS)" width="100%" />
+        <img src="assets/project-pms.svg" alt="Ismobiophotonics — Cross-Platform Project Management System" width="100%" />
       </a>
       <br />
       <p align="left">
-        <strong><a href="https://github.com/sharmamadhvi347/Ismobiophotonics">Project Management System (PMS)</a></strong><br />
-        Full-stack cross-platform PMS spanning Web and Mobile (Android primary) on a unified NestJS REST API and PostgreSQL database—delivering real-time sync, user-scoped resource isolation, shared TypeScript contracts, structured logging, and token encryption.
+        <strong><a href="https://github.com/sharmamadhvi347/Ismobiophotonics">Ismobiophotonics</a></strong><br />
+        Full-stack cross-platform project management system spanning Web and Mobile (Android primary) on a unified NestJS REST API and PostgreSQL database—delivering real-time sync, user-scoped resource isolation, shared TypeScript contracts, structured logging, and token encryption.
       </p>
       <p align="left">
         <img src="https://img.shields.io/badge/NestJS-f43f5e?style=flat-square&labelColor=0f172a" alt="NestJS" />
@@ -117,7 +135,7 @@
 
 <a id="contribution_snake"></a>
 
-## `03 // CONTRIBUTION_SNAKE`
+## Contribution Snake
 
 <div align="center">
   <picture>
@@ -132,14 +150,14 @@
 
 <a id="tech_loadout"></a>
 
-## `04 // TECH_LOADOUT`
+## Tech Stack
 
 <div align="center">
 
 <table>
   <tr>
-    <th align="left" width="220"><code>// CATEGORY</code></th>
-    <th align="left"><code>// EQUIPPED STACK</code></th>
+    <th align="left" width="220">Category</th>
+    <th align="left">Equipped Stack</th>
   </tr>
   <tr>
     <td valign="middle"><strong>Languages</strong></td>
@@ -197,7 +215,7 @@
 
 <a id="developer_telemetry"></a>
 
-## `05 // DEVELOPER_TELEMETRY`
+## GitHub Telemetry
 
 <div align="center">
 
@@ -235,7 +253,7 @@
 
 <a id="dev_meme_corner"></a>
 
-## `06 // DEV_MEME_CORNER`
+## Dev Meme Corner
 
 <div align="center">
 
@@ -264,7 +282,7 @@
 
 <a id="establish_connection"></a>
 
-## `07 // ESTABLISH_CONNECTION`
+## Connect
 
 <div align="center">
 
