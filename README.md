@@ -219,9 +219,7 @@ const madhvi = {
       <img src="https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge&logo=python&logoColor=f43f5e" alt="Matplotlib" title="Matplotlib — Data Visualization" /><br />
       <img src="https://img.shields.io/badge/LangGraph-0f172a?style=for-the-badge&logo=langgraph&logoColor=22d3ee" alt="LangGraph" title="LangGraph — Stateful Multi-Agent Workflows &amp; Checkpointing" />
       <img src="https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=a855f7" alt="LangChain" title="LangChain — LLM Orchestration &amp; Structured Tooling" />
-      <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge" alt="RAG" title="RAG — Retrieval-Augmented Generation Pipelines" />
-      <img src="https://img.shields.io/badge/Ollama-0f172a?style=for-the-badge&logo=ollama&logoColor=f43f5e" alt="Ollama" title="Ollama — Local Open-Weight LLM Inference" />
-      <img src="https://img.shields.io/badge/ChromaDB-0f172a?style=for-the-badge" alt="ChromaDB" title="ChromaDB — Vector Database for Semantic Retrieval" /><br />
+      <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge" alt="RAG" title="RAG — Retrieval-Augmented Generation Pipelines" /><br />
       <img src="https://img.shields.io/badge/Google%20ADK-0f172a?style=for-the-badge&logo=google&logoColor=22d3ee" alt="Google ADK" title="Google ADK — Agent Development Kit for Multi-Agent Systems" />
       <img src="https://img.shields.io/badge/Vertex%20AI%20Agent%20Builder-0f172a?style=for-the-badge&logo=googlecloud&logoColor=a855f7" alt="Vertex AI Agent Builder" title="Vertex AI Agent Builder — Enterprise AI Agents &amp; Grounding" />
       <img src="https://img.shields.io/badge/Google%20Cloud%20Skills%20Boost-0f172a?style=for-the-badge&logo=googlecloud&logoColor=22d3ee" alt="Google Cloud Skills Boost" title="Google Cloud Skills Boost — Verified Cloud &amp; GenAI Skill Badges" />
