@@ -143,49 +143,80 @@ const madhvi = {
   <tr>
     <td valign="middle"><strong>Languages</strong></td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=c,cpp,java,py,ts,js,html,css,powershell,latex&perline=10" alt="C, C++, Java, Python, TypeScript, JavaScript, HTML5, CSS3, PowerShell, LaTeX" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>Frontend &amp; Mobile</strong></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,threejs,vite&perline=10" alt="React Native, Next.js, Angular, TailwindCSS, Three.js, Vite" /><br />
-      <img src="https://img.shields.io/badge/React%20Native-0f172a?style=for-the-badge&logo=react&logoColor=22d3ee" alt="React Native" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>Backend &amp; Security</strong></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,flask&perline=10" alt="Node.js, Express.js, NestJS, FastAPI, Flask" /><br />
-      <img src="https://img.shields.io/badge/JWT-0f172a?style=for-the-badge&logo=jsonwebtokens&logoColor=f43f5e" alt="JWT" />
-      <img src="https://img.shields.io/badge/Cisco-0f172a?style=for-the-badge&logo=cisco&logoColor=22d3ee" alt="Cisco" />
-      <img src="https://img.shields.io/badge/Mosquitto%20(MQTT)-0f172a?style=for-the-badge&logo=eclipsemosquitto&logoColor=a855f7" alt="Mosquitto MQTT" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>Databases &amp; Data</strong></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,sqlite,redis&perline=10" alt="PostgreSQL, MongoDB, MySQL, Supabase, SQLite, Redis" /><br />
-      <img src="https://img.shields.io/badge/Snowflake-0f172a?style=for-the-badge&logo=snowflake&logoColor=22d3ee" alt="Snowflake" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>AI / ML</strong></td>
-    <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=sklearn&perline=10" alt="scikit-learn" /><br />
-      <img src="https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=22d3ee" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=a855f7" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge&logo=python&logoColor=f43f5e" alt="Matplotlib" />
+      <img src="https://skillicons.dev/icons?i=c" height="44" alt="C" title="C — Systems &amp; Low-Level" />
+      <img src="https://skillicons.dev/icons?i=cpp" height="44" alt="C++" title="C++ — DSA &amp; High-Performance Systems" />
+      <img src="https://skillicons.dev/icons?i=java" height="44" alt="Java" title="Java — OOP &amp; Backend Systems" />
+      <img src="https://skillicons.dev/icons?i=py" height="44" alt="Python" title="Python — AI/ML, Scripting &amp; Backend" />
+      <img src="https://skillicons.dev/icons?i=ts" height="44" alt="TypeScript" title="TypeScript — Type-Safe Full-Stack" />
+      <img src="https://skillicons.dev/icons?i=js" height="44" alt="JavaScript" title="JavaScript — Web &amp; Async Runtime" />
+      <img src="https://skillicons.dev/icons?i=html" height="44" alt="HTML5" title="HTML5 — Semantic Web Structure" />
+      <img src="https://skillicons.dev/icons?i=css" height="44" alt="CSS3" title="CSS3 — Modern Layouts &amp; Animations" />
+      <img src="https://skillicons.dev/icons?i=powershell" height="44" alt="PowerShell" title="PowerShell — Windows Automation &amp; CLI" />
+      <img src="https://skillicons.dev/icons?i=latex" height="44" alt="LaTeX" title="LaTeX — Technical &amp; Research Typesetting" />
     </td>
   </tr>
   <tr>
     <td valign="middle"><strong>Cloud, DevOps &amp; Tools</strong></td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=aws,azure,docker,vercel,netlify,git,github,postman,figma&perline=10" alt="AWS, Azure, Docker, Vercel, Netlify, Git, GitHub, Postman, Figma" /><br />
-      <img src="https://img.shields.io/badge/Render-0f172a?style=for-the-badge&logo=render&logoColor=22d3ee" alt="Render" />
-      <img src="https://img.shields.io/badge/Jasmine-0f172a?style=for-the-badge&logo=jasmine&logoColor=a855f7" alt="Jasmine" />
-      <img src="https://img.shields.io/badge/Canva-0f172a?style=for-the-badge&logo=canva&logoColor=22d3ee" alt="Canva" />
-      <img src="https://img.shields.io/badge/Adobe-0f172a?style=for-the-badge&logo=adobe&logoColor=f43f5e" alt="Adobe" />
+      <img src="https://skillicons.dev/icons?i=aws" height="44" alt="AWS" title="AWS — Cloud Infrastructure" />
+      <img src="https://skillicons.dev/icons?i=azure" height="44" alt="Azure" title="Azure — Cloud Services &amp; Deployment" />
+      <img src="https://skillicons.dev/icons?i=docker" height="44" alt="Docker" title="Docker — Containerized Sandboxes &amp; Builds" />
+      <img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Vercel" title="Vercel — Frontend &amp; Edge Hosting" />
+      <img src="https://skillicons.dev/icons?i=netlify" height="44" alt="Netlify" title="Netlify — Static &amp; Jamstack Deploys" />
+      <img src="https://skillicons.dev/icons?i=git" height="44" alt="Git" title="Git — Version Control" />
+      <img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub" title="GitHub — Collaboration &amp; CI/CD" />
+      <img src="https://skillicons.dev/icons?i=postman" height="44" alt="Postman" title="Postman — API Testing &amp; Debugging" />
+      <img src="https://skillicons.dev/icons?i=figma" height="44" alt="Figma" title="Figma — UI/UX Prototyping" /><br />
+      <img src="https://img.shields.io/badge/Render-0f172a?style=for-the-badge&logo=render&logoColor=22d3ee" alt="Render" title="Render — Cloud Backend Hosting" />
+      <img src="https://img.shields.io/badge/Jasmine-0f172a?style=for-the-badge&logo=jasmine&logoColor=a855f7" alt="Jasmine" title="Jasmine — JavaScript Unit Testing" />
+      <img src="https://img.shields.io/badge/Canva-0f172a?style=for-the-badge&logo=canva&logoColor=22d3ee" alt="Canva" title="Canva — Visual Design" />
+      <img src="https://img.shields.io/badge/Adobe-0f172a?style=for-the-badge&logo=adobe&logoColor=f43f5e" alt="Adobe" title="Adobe — Creative Suite" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Frontend &amp; Mobile</strong></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=react" height="44" alt="React" title="React — Component-Driven UI" />
+      <img src="https://skillicons.dev/icons?i=nextjs" height="44" alt="Next.js" title="Next.js — Full-Stack React Framework" />
+      <img src="https://skillicons.dev/icons?i=angular" height="44" alt="Angular" title="Angular — Enterprise Web Apps" />
+      <img src="https://skillicons.dev/icons?i=tailwind" height="44" alt="Tailwind CSS" title="Tailwind CSS — Utility-First Styling" />
+      <img src="https://skillicons.dev/icons?i=threejs" height="44" alt="Three.js" title="Three.js — 3D Web Graphics" />
+      <img src="https://skillicons.dev/icons?i=vite" height="44" alt="Vite" title="Vite — Fast Frontend Bundler" /><br />
+      <img src="https://img.shields.io/badge/React%20Native-0f172a?style=for-the-badge&logo=react&logoColor=22d3ee" alt="React Native" title="React Native — Cross-Platform Mobile Apps" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Backend &amp; Security</strong></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=nodejs" height="44" alt="Node.js" title="Node.js — JavaScript Server Runtime" />
+      <img src="https://skillicons.dev/icons?i=express" height="44" alt="Express.js" title="Express.js — Lightweight REST APIs" />
+      <img src="https://skillicons.dev/icons?i=nestjs" height="44" alt="NestJS" title="NestJS — Modular TypeScript Backend" />
+      <img src="https://skillicons.dev/icons?i=fastapi" height="44" alt="FastAPI" title="FastAPI — High-Performance Python APIs" />
+      <img src="https://skillicons.dev/icons?i=flask" height="44" alt="Flask" title="Flask — Micro Web Framework" /><br />
+      <img src="https://img.shields.io/badge/JWT-0f172a?style=for-the-badge&logo=jsonwebtokens&logoColor=f43f5e" alt="JWT" title="JWT — Stateless Auth &amp; Token Security" />
+      <img src="https://img.shields.io/badge/Cisco-0f172a?style=for-the-badge&logo=cisco&logoColor=22d3ee" alt="Cisco" title="Cisco — Networking &amp; Security" />
+      <img src="https://img.shields.io/badge/Mosquitto%20(MQTT)-0f172a?style=for-the-badge&logo=eclipsemosquitto&logoColor=a855f7" alt="Mosquitto (MQTT)" title="Mosquitto (MQTT) — IoT Messaging Broker" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Databases &amp; Data</strong></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=postgres" height="44" alt="PostgreSQL" title="PostgreSQL — Relational SQL Database" />
+      <img src="https://skillicons.dev/icons?i=mongodb" height="44" alt="MongoDB" title="MongoDB — NoSQL Document Database" />
+      <img src="https://skillicons.dev/icons?i=mysql" height="44" alt="MySQL" title="MySQL — Relational Database" />
+      <img src="https://skillicons.dev/icons?i=supabase" height="44" alt="Supabase" title="Supabase — Postgres, Auth &amp; Realtime" />
+      <img src="https://skillicons.dev/icons?i=sqlite" height="44" alt="SQLite" title="SQLite — Embedded Local Database" />
+      <img src="https://skillicons.dev/icons?i=redis" height="44" alt="Redis" title="Redis — In-Memory Caching &amp; Queues" /><br />
+      <img src="https://img.shields.io/badge/Snowflake-0f172a?style=for-the-badge&logo=snowflake&logoColor=22d3ee" alt="Snowflake" title="Snowflake — Cloud Data Warehouse" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>AI / ML</strong></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=sklearn" height="44" alt="scikit-learn" title="scikit-learn — Classical Machine Learning" /><br />
+      <img src="https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=22d3ee" alt="NumPy" title="NumPy — Numerical Computing" />
+      <img src="https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=a855f7" alt="Pandas" title="Pandas — Data Analysis &amp; Pipelines" />
+      <img src="https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge&logo=python&logoColor=f43f5e" alt="Matplotlib" title="Matplotlib — Data Visualization" />
     </td>
   </tr>
 </table>
