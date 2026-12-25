@@ -225,6 +225,15 @@ const madhvi = {
       <img src="https://img.shields.io/badge/Google%20Cloud%20Skills%20Boost-0f172a?style=for-the-badge&logo=googlecloud&logoColor=22d3ee" alt="Google Cloud Skills Boost" title="Google Cloud Skills Boost — Verified Cloud &amp; GenAI Skill Badges" />
     </td>
   </tr>
+  <tr>
+    <td valign="middle"><strong>Operating Systems</strong></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=windows" height="44" alt="Windows 11" title="Windows 11 — Primary Dev Environment &amp; PowerShell Workflows" />
+      <img src="https://skillicons.dev/icons?i=apple" height="44" alt="macOS" title="macOS — Unix Dev Environment &amp; Cross-Platform Testing" />
+      <img src="https://skillicons.dev/icons?i=kali" height="44" alt="Kali Linux" title="Kali Linux — Cybersecurity Testing &amp; Network Analysis" />
+      <img src="https://skillicons.dev/icons?i=ubuntu" height="44" alt="Ubuntu" title="Ubuntu — Linux Server, Docker &amp; CI/CD Environment" />
+    </td>
+  </tr>
 </table>
 
 </div>
